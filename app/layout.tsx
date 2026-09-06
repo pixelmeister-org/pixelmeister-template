@@ -1,8 +1,8 @@
-// app/layout.tsx — pixelmeister Template-Repo
+// app/layout.tsx — pixelheld Template-Repo
 // EditKit wird hier im Root-Layout eingebunden — für jede Kundenseite erforderlich.
 import { EditKit } from "../editkit/edit-kit";
 
-export const metadata = { title: "Mein Unternehmen — pixelmeister" };
+export const metadata = { title: "Mein Unternehmen — pixelheld" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

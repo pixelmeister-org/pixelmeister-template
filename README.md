@@ -1,6 +1,6 @@
-# pixelmeister Template
+# pixelheld Template
 
-Startpunkt für neue Kundenprojekte auf der pixelmeister-Plattform.
+Startpunkt für neue Kundenprojekte auf der pixelheld-Plattform.
 
 ## Verwendung
 
@@ -13,7 +13,7 @@ Startpunkt für neue Kundenprojekte auf der pixelmeister-Plattform.
 
 ### EditKit im Root-Layout
 
-Der pixelmeister-Editor benötigt `<EditKit />` im Root-Layout (`app/layout.tsx`).
+Der pixelheld-Editor benötigt `<EditKit />` im Root-Layout (`app/layout.tsx`).
 EditKit ist in `editkit/edit-kit.tsx` definiert und wird automatisch mitgeliefert.
 **Nicht entfernen** — ohne EditKit funktioniert der visuelle Editor nicht.
 
@@ -49,10 +49,10 @@ Sie schützt die Sandbox-URL im Editier-Modus via `pm_token`-Cookie.
 
 | Variable | Seite | Beschreibung |
 |---|---|---|
-| `PIXELMEISTER_EDIT_MODE` | Server | `"1"` wenn Sandbox im Editier-Modus |
-| `PIXELMEISTER_PREVIEW_TOKEN` | Server | Geheimes Token für Sandbox-Zugriff |
-| `NEXT_PUBLIC_PIXELMEISTER_EDIT_MODE` | Client | `"1"` wenn EditKit aktiv sein soll |
-| `NEXT_PUBLIC_PIXELMEISTER_PORTAL_ORIGIN` | Client | URL des pixelmeister-Portals (für postMessage) |
+| `PIXELHELD_EDIT_MODE` | Server | `"1"` wenn Sandbox im Editier-Modus |
+| `PIXELHELD_PREVIEW_TOKEN` | Server | Geheimes Token für Sandbox-Zugriff |
+| `NEXT_PUBLIC_PIXELHELD_EDIT_MODE` | Client | `"1"` wenn EditKit aktiv sein soll |
+| `NEXT_PUBLIC_PIXELHELD_PORTAL_ORIGIN` | Client | URL des pixelheld-Portals (für postMessage) |
 
-Diese Variablen werden automatisch von der pixelmeister-Plattform beim Hochfahren
+Diese Variablen werden automatisch von der pixelheld-Plattform beim Hochfahren
 einer Sandbox gesetzt — bei lokalem Entwickeln sind sie optional.

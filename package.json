@@ -1,5 +1,5 @@
 {
-  "name": "pixelmeister-template",
+  "name": "pixelheld-template",
   "private": true,
   "scripts": {
     "dev": "next dev",

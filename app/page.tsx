@@ -1,5 +1,5 @@
-// app/page.tsx — pixelmeister Template-Repo
-// Platzhalter-Sektionen: jede hat ein data-edit-id für den pixelmeister-Editor.
+// app/page.tsx — pixelheld Template-Repo
+// Platzhalter-Sektionen: jede hat ein data-edit-id für den pixelheld-Editor.
 export default function Home() {
   return (
     <main style={{ maxWidth: 720, margin: "0 auto", padding: 48 }}>

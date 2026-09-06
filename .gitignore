@@ -1,3 +1,7 @@
 node_modules/
 .next/
 tsconfig.tsbuildinfo
+
+# Injected runner artifacts (including branches from before the rename)
+.pixelheld/
+.pixelmeister/
